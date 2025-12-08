@@ -1,0 +1,121 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="room_boxes_5x5_center_1_8">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- =============================== -->
+    <!--     TƯỜNG PHÒNG 5×5 (TÂM 1.8,1.8) -->
+    <!-- =============================== -->
+
+    <!-- Bắc -->
+    <model name="wall_north">
+      <static>true</static>
+      <link name="link">
+        <pose>1.8 4.3 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>5 0.15 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>5 0.15 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Nam -->
+    <model name="wall_south">
+      <static>true</static>
+      <link name="link">
+        <pose>1.8 -0.7 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>5 0.15 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>5 0.15 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Tây -->
+    <model name="wall_west">
+      <static>true</static>
+      <link name="link">
+        <pose>-0.7 1.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.15 5 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.15 5 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Đông -->
+    <model name="wall_east">
+      <static>true</static>
+      <link name="link">
+        <pose>4.3 1.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.15 5 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.15 5 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- =============================== -->
+    <!--          3 HỘP VẬT CẢN          -->
+    <!-- =============================== -->
+
+    <!-- Hộp 1: dưới trái -->
+    <model name="box_1">
+      <static>true</static>
+      <link name="link">
+        <pose>1 1 0.25 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.7 0.7 0.5</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.7 0.7 0.5</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Hộp 2: giữa phòng lệch phải -->
+    <model name="box_2">
+      <static>true</static>
+      <link name="link">
+        <pose>2.8 1.8 0.25 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.8 0.8 0.5</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.8 0.8 0.5</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Hộp 3: phía trên trái -->
+    <model name="box_3">
+      <static>true</static>
+      <link name="link">
+        <pose>0.4 3.4 0.3 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.9 0.6 0.6</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.9 0.6 0.6</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
+

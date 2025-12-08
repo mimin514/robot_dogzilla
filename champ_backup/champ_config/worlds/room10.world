@@ -1,0 +1,75 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="room_boxes_10x10_center_2_5">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- =============================== -->
+    <!--     TƯỜNG PHÒNG 10×10 (TÂM 2.5,2.5) -->
+    <!-- =============================== -->
+
+    <!-- Bắc (y = 7.5) -->
+    <model name="wall_north">
+      <static>true</static>
+      <link name="link">
+        <pose>2.5 7.5 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Nam (y = -2.5) -->
+    <model name="wall_south">
+      <static>true</static>
+      <link name="link">
+        <pose>2.5 -2.5 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Tây (x = -2.5) -->
+    <model name="wall_west">
+      <static>true</static>
+      <link name="link">
+        <pose>-2.5 2.5 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Đông (x = 7.5) -->
+    <model name="wall_east">
+      <static>true</static>
+      <link name="link">
+        <pose>7.5 2.5 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
+

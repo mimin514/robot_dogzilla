@@ -1,0 +1,155 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="maze_zigzag_5x5_center_1_8">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- =============================== -->
+    <!--   PHÒNG KÍN 5×5 (TÂM 1.8, 1.8)  -->
+    <!-- =============================== -->
+
+    <!-- Bắc -->
+    <model name="wall_north">
+      <static>true</static>
+      <link name="link">
+        <pose>1.8 4.3 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box><size>5 0.15 1</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>5 0.15 1</size></box>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Nam -->
+    <model name="wall_south">
+      <static>true</static>
+      <link name="link">
+        <pose>1.8 -0.7 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box><size>5 0.15 1</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>5 0.15 1</size></box>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Tây -->
+    <model name="wall_west">
+      <static>true</static>
+      <link name="link">
+        <pose>-0.7 1.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box><size>0.15 5 1</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>0.15 5 1</size></box>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Đông -->
+    <model name="wall_east">
+      <static>true</static>
+      <link name="link">
+        <pose>4.3 1.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box><size>0.15 5 1</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>0.15 5 1</size></box>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- =============================== -->
+    <!--        3 THANH NGANG ZIGZAG     -->
+    <!-- =============================== -->
+
+    <!-- Row 1: gần đáy, bám tường trái -> chừa lối bên phải -->
+    <!-- x từ -0.7 tới 2.0 => length = 2.7, tâm x = 0.65 -->
+    <model name="zig_row1">
+      <static>true</static>
+      <link name="link">
+        <!-- y = 0.8 -->
+        <pose>0.65 0.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box><size>2.7 0.15 1</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>2.7 0.15 1</size></box>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Row 2: giữa phòng, bám từ bên phải vào -> chừa lối bên trái -->
+    <!-- x từ 2.0 tới 4.3 => length = 2.3, tâm x = 3.15 -->
+    <model name="zig_row2">
+      <static>true</static>
+      <link name="link">
+        <!-- y = 1.8 -->
+        <pose>3.15 1.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box><size>2.3 0.15 1</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>2.3 0.15 1</size></box>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Row 3: phía trên, bám tường trái -> chừa lối bên phải -->
+    <!-- x từ -0.7 tới 2.0 => length = 2.7, tâm x = 0.65 -->
+    <model name="zig_row3">
+      <static>true</static>
+      <link name="link">
+        <!-- y = 2.8 -->
+        <pose>0.65 2.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry>
+            <box><size>2.7 0.15 1</size></box>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <box><size>2.7 0.15 1</size></box>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
+

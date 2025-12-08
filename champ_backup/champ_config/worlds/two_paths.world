@@ -1,0 +1,107 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="two_paths">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- Tường bao (4 phía) để LiDAR thấy biên phòng -->
+    <model name="wall_north">
+      <static>true</static>
+      <link name="link">
+        <pose>0 8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>16 0.2 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>16 0.2 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <model name="wall_south">
+      <static>true</static>
+      <link name="link">
+        <pose>0 -8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>16 0.2 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>16 0.2 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <model name="wall_west">
+      <static>true</static>
+      <link name="link">
+        <pose>-8 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.2 16 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.2 16 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <model name="wall_east">
+      <static>true</static>
+      <link name="link">
+        <pose>8 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.2 16 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.2 16 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Obstacle lớn ở giữa -->
+    <model name="center_block">
+      <static>true</static>
+      <link name="link">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>4 6 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>4 6 1</size></box></geometry>
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Khối nhỏ tạo khe hẹp phía trên (lối A: ngắn nhưng chật) -->
+    <model name="narrow_block">
+      <static>true</static>
+      <link name="link">
+        <!-- Đặt gần mép trên của center_block, chừa gap nhỏ -->
+        <pose>0 4.2 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>2 1 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>2 1 1</size></box></geometry>
+          <material>
+            <ambient>0.9 0.3 0.3 1</ambient>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Tuỳ theo start/goal, planner có thể chọn: -->
+    <!-- - Đi qua khe trên (ngắn nhưng sát obstacle)
+         - Hoặc vòng xuống dưới (dài nhưng thoáng) -->
+
+  </world>
+</sdf>
+

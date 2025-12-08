@@ -1,0 +1,79 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="room_boxes_10x10_center_1_8">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- =============================== -->
+    <!--     TƯỜNG PHÒNG 10×10 (TÂM 1.8,1.8) -->
+    <!-- =============================== -->
+
+    <!-- Bắc -->
+    <model name="wall_north">
+      <static>true</static>
+      <link name="link">
+        <!-- y = 6.8, dài 10 theo trục x -->
+        <pose>1.8 6.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Nam -->
+    <model name="wall_south">
+      <static>true</static>
+      <link name="link">
+        <!-- y = -3.2 -->
+        <pose>1.8 -3.2 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>10 0.15 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Tây -->
+    <model name="wall_west">
+      <static>true</static>
+      <link name="link">
+        <!-- x = -3.2, dài 10 theo trục y -->
+        <pose>-3.2 1.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Đông -->
+    <model name="wall_east">
+      <static>true</static>
+      <link name="link">
+        <!-- x = 6.8 -->
+        <pose>6.8 1.8 0.5 0 0 0</pose>
+        <collision name="collision">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><box><size>0.15 10 1</size></box></geometry>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
+

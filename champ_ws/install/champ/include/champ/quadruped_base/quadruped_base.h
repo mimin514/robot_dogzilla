@@ -1,0 +1,1 @@
+/home/yahboom/champ_ws/src/champ/champ/include/champ/quadruped_base/quadruped_base.h

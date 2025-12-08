@@ -1,0 +1,58 @@
+[0.042s] Invoking command in '/home/yahboom/champ_ws/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake /home/yahboom/champ_ws/src/champ/champ -DCMAKE_INSTALL_PREFIX=/home/yahboom/champ_ws/install/champ
+[0.062s] -- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.215s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.222s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[0.255s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.257s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.263s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.276s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.292s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.357s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.359s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.504s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.680s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.761s] -- Configuring done
+[0.767s] -- Generating done
+[0.769s] -- Build files have been written to: /home/yahboom/champ_ws/build/champ
+[0.784s] Invoked command in '/home/yahboom/champ_ws/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake /home/yahboom/champ_ws/src/champ/champ -DCMAKE_INSTALL_PREFIX=/home/yahboom/champ_ws/install/champ
+[0.785s] Invoking command in '/home/yahboom/champ_ws/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ -- -j4 -l4
+[0.839s] Invoked command in '/home/yahboom/champ_ws/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ -- -j4 -l4
+[0.879s] Invoking command in '/home/yahboom/champ_ws/build/champ': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ
+[0.890s] -- Install configuration: ""
+[0.890s] -- Execute custom install script
+[0.891s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/.git
+[0.891s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/LICENSE
+[0.891s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/README.md
+[0.892s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/bla/basic_linear_algebra.h
+[0.892s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/bla/memory_delegate.h
+[0.892s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/body_controller/body_controller.h
+[0.892s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/geometry/geometry.h
+[0.892s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/kinematics/kinematics.h
+[0.892s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/leg_controller/leg_controller.h
+[0.892s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/leg_controller/phase_generator.h
+[0.895s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/leg_controller/trajectory_planner.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/macros/macros.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/odometry/odometry.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/quadruped_base/quadruped_base.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/quadruped_base/quadruped_components.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/quadruped_base/quadruped_joint.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/quadruped_base/quadruped_leg.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/utils/urdf_loader.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/include/champ/utils/xmlrpc_helpers.h
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/ament_index/resource_index/package_run_dependencies/champ
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/ament_index/resource_index/parent_prefix_path/champ
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/environment/ament_prefix_path.sh
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/environment/ament_prefix_path.dsv
+[0.896s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/environment/path.sh
+[0.897s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/environment/path.dsv
+[0.897s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/local_setup.bash
+[0.897s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/local_setup.sh
+[0.897s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/local_setup.zsh
+[0.897s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/local_setup.dsv
+[0.898s] -- Symlinking: /home/yahboom/champ_ws/install/champ/share/champ/package.dsv
+[0.912s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/ament_index/resource_index/packages/champ
+[0.912s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.912s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/cmake/champConfig.cmake
+[0.912s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/cmake/champConfig-version.cmake
+[0.913s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ/share/champ/package.xml
+[0.914s] Invoked command in '/home/yahboom/champ_ws/build/champ' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/cartoros2/install/yahboom_dog_joint_state:/home/yahboom/cartoros2/install/yahboom_description:/home/yahboom/cartoros2/install/yahboom_color_identify_server:/home/yahboom/cartoros2/install/yahboom_bringup:/home/yahboom/cartoros2/install/yahboom_base:/home/yahboom/cartoros2/install/yahboom_app_save_map:/home/yahboom/cartoros2/install/update_map:/home/yahboom/cartoros2/install/rosboard:/home/yahboom/cartoros2/install/path_planner_server:/home/yahboom/cartoros2/install/localization_server:/home/yahboom/cartoros2/install/laserscan_to_point_pulisher:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ

@@ -1,0 +1,1 @@
+/home/yahboom/champ_ws/src/champ_cartographer/config/pure_localization.lua

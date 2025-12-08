@@ -1,0 +1,166 @@
+[0.000000] (-) TimerEvent: {}
+[0.008223] (-) JobUnselected: {'identifier': 'champ'}
+[0.008303] (-) JobUnselected: {'identifier': 'champ_base'}
+[0.008325] (-) JobUnselected: {'identifier': 'champ_bringup'}
+[0.008343] (-) JobUnselected: {'identifier': 'champ_config'}
+[0.008359] (-) JobUnselected: {'identifier': 'champ_description'}
+[0.008376] (-) JobUnselected: {'identifier': 'champ_gazebo'}
+[0.008392] (-) JobUnselected: {'identifier': 'champ_msgs'}
+[0.008407] (-) JobUnselected: {'identifier': 'champ_navigation'}
+[0.008423] (-) JobUnselected: {'identifier': 'champ_teleop'}
+[0.008444] (champ_cartographer) JobQueued: {'identifier': 'champ_cartographer', 'dependencies': OrderedDict()}
+[0.008472] (champ_cartographer) JobStarted: {'identifier': 'champ_cartographer'}
+[0.064890] (champ_cartographer) JobProgress: {'identifier': 'champ_cartographer', 'progress': 'cmake'}
+[0.076272] (champ_cartographer) Command: {'cmd': ['/usr/bin/cmake', '/home/yahboom/champ_ws/src/champ_cartographer', '-DCMAKE_INSTALL_PREFIX=/home/yahboom/champ_ws/install/champ_cartographer'], 'cwd': '/home/yahboom/champ_ws/build/champ_cartographer', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yahboom'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/include/std_msgs/std_msgs/msg/:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:'), ('HOME', '/home/yahboom'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2844'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yahboom'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yahboom'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yahboom-virtual-machine:@/tmp/.ICE-unix/2220,unix/yahboom-virtual-machine:/tmp/.ICE-unix/2220'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2444bda7_46ba_4d3e_8d7e_c7a590b13dde'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CZZCH3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '12'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yahboom/champ_ws/build/champ_cartographer'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100034] (-) TimerEvent: {}
+[0.200490] (-) TimerEvent: {}
+[0.271429] (champ_cartographer) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.8 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300921] (-) TimerEvent: {}
+[0.403900] (-) TimerEvent: {}
+[0.505271] (-) TimerEvent: {}
+[0.606661] (-) TimerEvent: {}
+[0.707311] (-) TimerEvent: {}
+[0.811723] (-) TimerEvent: {}
+[0.889696] (champ_cartographer) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.911840] (-) TimerEvent: {}
+[1.014739] (-) TimerEvent: {}
+[1.030423] (champ_cartographer) StdoutLine: {'line': b'-- Found cartographer_ros: 2.0.9002 (/opt/ros/humble/share/cartographer_ros/cmake)\n'}
+[1.117589] (-) TimerEvent: {}
+[1.223600] (-) TimerEvent: {}
+[1.277805] (champ_cartographer) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.289450] (champ_cartographer) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.318449] (champ_cartographer) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.324236] (-) TimerEvent: {}
+[1.360879] (champ_cartographer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.424509] (-) TimerEvent: {}
+[1.450268] (champ_cartographer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.526556] (-) TimerEvent: {}
+[1.627937] (-) TimerEvent: {}
+[1.730403] (-) TimerEvent: {}
+[1.833892] (-) TimerEvent: {}
+[1.939326] (-) TimerEvent: {}
+[2.040205] (-) TimerEvent: {}
+[2.141697] (-) TimerEvent: {}
+[2.243435] (-) TimerEvent: {}
+[2.346799] (-) TimerEvent: {}
+[2.449479] (-) TimerEvent: {}
+[2.551529] (-) TimerEvent: {}
+[2.651950] (-) TimerEvent: {}
+[2.758091] (-) TimerEvent: {}
+[2.859231] (-) TimerEvent: {}
+[2.961571] (-) TimerEvent: {}
+[3.062530] (-) TimerEvent: {}
+[3.163500] (-) TimerEvent: {}
+[3.264867] (-) TimerEvent: {}
+[3.365354] (-) TimerEvent: {}
+[3.467079] (-) TimerEvent: {}
+[3.515453] (champ_cartographer) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.532191] (champ_cartographer) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.567181] (-) TimerEvent: {}
+[3.670003] (-) TimerEvent: {}
+[3.772018] (-) TimerEvent: {}
+[3.873002] (-) TimerEvent: {}
+[3.974731] (-) TimerEvent: {}
+[4.043012] (champ_cartographer) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.076898] (-) TimerEvent: {}
+[4.179581] (-) TimerEvent: {}
+[4.280416] (-) TimerEvent: {}
+[4.380778] (-) TimerEvent: {}
+[4.481983] (-) TimerEvent: {}
+[4.584612] (-) TimerEvent: {}
+[4.685738] (-) TimerEvent: {}
+[4.789540] (-) TimerEvent: {}
+[4.891726] (-) TimerEvent: {}
+[5.000237] (-) TimerEvent: {}
+[5.100928] (-) TimerEvent: {}
+[5.201530] (-) TimerEvent: {}
+[5.305550] (-) TimerEvent: {}
+[5.410935] (-) TimerEvent: {}
+[5.513184] (-) TimerEvent: {}
+[5.615362] (-) TimerEvent: {}
+[5.721919] (-) TimerEvent: {}
+[5.825435] (-) TimerEvent: {}
+[5.930377] (-) TimerEvent: {}
+[6.031835] (-) TimerEvent: {}
+[6.132833] (-) TimerEvent: {}
+[6.239073] (-) TimerEvent: {}
+[6.339709] (-) TimerEvent: {}
+[6.440768] (-) TimerEvent: {}
+[6.545737] (-) TimerEvent: {}
+[6.646371] (-) TimerEvent: {}
+[6.746826] (-) TimerEvent: {}
+[6.847265] (-) TimerEvent: {}
+[6.947875] (-) TimerEvent: {}
+[7.051312] (-) TimerEvent: {}
+[7.157102] (-) TimerEvent: {}
+[7.262378] (-) TimerEvent: {}
+[7.363063] (-) TimerEvent: {}
+[7.463763] (-) TimerEvent: {}
+[7.568397] (-) TimerEvent: {}
+[7.668858] (-) TimerEvent: {}
+[7.769511] (-) TimerEvent: {}
+[7.870806] (-) TimerEvent: {}
+[7.978720] (-) TimerEvent: {}
+[8.083869] (-) TimerEvent: {}
+[8.187903] (-) TimerEvent: {}
+[8.289480] (-) TimerEvent: {}
+[8.395334] (-) TimerEvent: {}
+[8.496076] (-) TimerEvent: {}
+[8.602221] (-) TimerEvent: {}
+[8.703614] (-) TimerEvent: {}
+[8.805311] (-) TimerEvent: {}
+[8.908044] (-) TimerEvent: {}
+[9.011560] (-) TimerEvent: {}
+[9.019115] (champ_cartographer) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[9.114397] (-) TimerEvent: {}
+[9.214926] (-) TimerEvent: {}
+[9.320330] (-) TimerEvent: {}
+[9.376466] (champ_cartographer) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[9.380013] (champ_cartographer) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[9.382495] (champ_cartographer) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[9.394471] (champ_cartographer) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[9.394734] (champ_cartographer) StdoutLine: {'line': b'-- Configuring done\n'}
+[9.419139] (champ_cartographer) StdoutLine: {'line': b'-- Generating done\n'}
+[9.423049] (-) TimerEvent: {}
+[9.429819] (champ_cartographer) StdoutLine: {'line': b'-- Build files have been written to: /home/yahboom/champ_ws/build/champ_cartographer\n'}
+[9.446816] (champ_cartographer) CommandEnded: {'returncode': 0}
+[9.448765] (champ_cartographer) JobProgress: {'identifier': 'champ_cartographer', 'progress': 'build'}
+[9.464330] (champ_cartographer) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/yahboom/champ_ws/build/champ_cartographer', '--', '-j4', '-l4'], 'cwd': '/home/yahboom/champ_ws/build/champ_cartographer', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yahboom'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/include/std_msgs/std_msgs/msg/:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:'), ('HOME', '/home/yahboom'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2844'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yahboom'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yahboom'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yahboom-virtual-machine:@/tmp/.ICE-unix/2220,unix/yahboom-virtual-machine:/tmp/.ICE-unix/2220'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2444bda7_46ba_4d3e_8d7e_c7a590b13dde'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CZZCH3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '12'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yahboom/champ_ws/build/champ_cartographer'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[9.525150] (-) TimerEvent: {}
+[9.628416] (-) TimerEvent: {}
+[9.730906] (-) TimerEvent: {}
+[9.834962] (-) TimerEvent: {}
+[9.853585] (champ_cartographer) CommandEnded: {'returncode': 0}
+[9.934995] (-) TimerEvent: {}
+[10.030278] (champ_cartographer) JobProgress: {'identifier': 'champ_cartographer', 'progress': 'install'}
+[10.035799] (-) TimerEvent: {}
+[10.062515] (champ_cartographer) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/yahboom/champ_ws/build/champ_cartographer'], 'cwd': '/home/yahboom/champ_ws/build/champ_cartographer', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yahboom'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/include/std_msgs/std_msgs/msg/:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:'), ('HOME', '/home/yahboom'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('SYSTEMD_EXEC_PID', '2844'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yahboom'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'yahboom'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/yahboom-virtual-machine:@/tmp/.ICE-unix/2220,unix/yahboom-virtual-machine:/tmp/.ICE-unix/2220'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2444bda7_46ba_4d3e_8d7e_c7a590b13dde'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CZZCH3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '12'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/yahboom/champ_ws/build/champ_cartographer'), ('TURTLEBOT3_MODEL', 'burger'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[10.141043] (-) TimerEvent: {}
+[10.152695] (champ_cartographer) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.152997] (champ_cartographer) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[10.153120] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/launch/cartographer.launch.py\n'}
+[10.156302] (champ_cartographer) StdoutLine: {'line': b'-- Symlinking: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/launch/pure_localization.launch.py\n'}
+[10.225309] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/config/cartographer_2d.lua\n'}
+[10.229255] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/ament_index/resource_index/package_run_dependencies/champ_cartographer\n'}
+[10.229657] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/ament_index/resource_index/parent_prefix_path/champ_cartographer\n'}
+[10.229743] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/environment/ament_prefix_path.sh\n'}
+[10.229813] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/environment/ament_prefix_path.dsv\n'}
+[10.229879] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/environment/path.sh\n'}
+[10.232513] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/environment/path.dsv\n'}
+[10.232740] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/local_setup.bash\n'}
+[10.232842] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/local_setup.sh\n'}
+[10.234403] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/local_setup.zsh\n'}
+[10.234709] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/local_setup.dsv\n'}
+[10.234813] (champ_cartographer) StdoutLine: {'line': b'-- Symlinking: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/package.dsv\n'}
+[10.241832] (-) TimerEvent: {}
+[10.286208] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/ament_index/resource_index/packages/champ_cartographer\n'}
+[10.294470] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/cmake/champ_cartographerConfig.cmake\n'}
+[10.294774] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/cmake/champ_cartographerConfig-version.cmake\n'}
+[10.294848] (champ_cartographer) StdoutLine: {'line': b'-- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_cartographer/share/champ_cartographer/package.xml\n'}
+[10.310313] (champ_cartographer) CommandEnded: {'returncode': 0}
+[10.348832] (-) TimerEvent: {}
+[10.451323] (-) TimerEvent: {}
+[10.558147] (-) TimerEvent: {}
+[10.658748] (-) TimerEvent: {}
+[10.673416] (champ_cartographer) JobEnded: {'identifier': 'champ_cartographer', 'rc': 0}
+[10.677913] (-) EventReactorShutdown: {}

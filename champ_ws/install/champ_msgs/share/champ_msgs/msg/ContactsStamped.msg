@@ -1,0 +1,1 @@
+/home/yahboom/champ_ws/src/champ/champ_msgs/msg/ContactsStamped.msg

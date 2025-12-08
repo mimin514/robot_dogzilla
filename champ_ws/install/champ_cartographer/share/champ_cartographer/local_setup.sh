@@ -1,0 +1,1 @@
+/home/yahboom/champ_ws/build/champ_cartographer/ament_cmake_environment_hooks/local_setup.sh

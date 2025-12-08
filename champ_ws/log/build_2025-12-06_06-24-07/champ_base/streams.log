@@ -1,0 +1,41 @@
+[0.071s] Invoking command in '/home/yahboom/champ_ws/build/champ_base': CMAKE_PREFIX_PATH=/home/yahboom/champ_ws/install/champ_msgs:/home/yahboom/champ_ws/install/champ:/home/yahboom/champ_ws/install/champ_teleop:/home/yahboom/champ_ws/install/champ_navigation:/home/yahboom/champ_ws/install/champ_gazebo:/home/yahboom/champ_ws/install/champ_bringup:/home/yahboom/champ_ws/install/champ_base:/home/yahboom/champ_ws/install/champ_description:/home/yahboom/champ_ws/install/champ_config:/home/yahboom/champ_ws/install/champ_cartographer:/opt/ros/humble LD_LIBRARY_PATH=/home/yahboom/champ_ws/install/champ_msgs/lib:/home/yahboom/champ_ws/install/champ_base/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/include/std_msgs/std_msgs/msg/:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/ /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ_base -- -j4 -l4
+[0.278s] [ 16%] Built target quadruped_controller
+[0.376s] [ 33%] Built target state_estimation
+[0.608s] [ 50%] Built target quadruped_controller_node
+[0.727s] [ 66%] Built target state_estimation_node
+[0.867s] [ 83%] Built target message_relay
+[1.065s] [100%] Built target message_relay_node
+[1.141s] Invoked command in '/home/yahboom/champ_ws/build/champ_base' returned '0': CMAKE_PREFIX_PATH=/home/yahboom/champ_ws/install/champ_msgs:/home/yahboom/champ_ws/install/champ:/home/yahboom/champ_ws/install/champ_teleop:/home/yahboom/champ_ws/install/champ_navigation:/home/yahboom/champ_ws/install/champ_gazebo:/home/yahboom/champ_ws/install/champ_bringup:/home/yahboom/champ_ws/install/champ_base:/home/yahboom/champ_ws/install/champ_description:/home/yahboom/champ_ws/install/champ_config:/home/yahboom/champ_ws/install/champ_cartographer:/opt/ros/humble LD_LIBRARY_PATH=/home/yahboom/champ_ws/install/champ_msgs/lib:/home/yahboom/champ_ws/install/champ_base/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/include/std_msgs/std_msgs/msg/:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/ /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ_base -- -j4 -l4
+[1.392s] Invoking command in '/home/yahboom/champ_ws/build/champ_base': CMAKE_PREFIX_PATH=/home/yahboom/champ_ws/install/champ_msgs:/home/yahboom/champ_ws/install/champ:/home/yahboom/champ_ws/install/champ_teleop:/home/yahboom/champ_ws/install/champ_navigation:/home/yahboom/champ_ws/install/champ_gazebo:/home/yahboom/champ_ws/install/champ_bringup:/home/yahboom/champ_ws/install/champ_base:/home/yahboom/champ_ws/install/champ_description:/home/yahboom/champ_ws/install/champ_config:/home/yahboom/champ_ws/install/champ_cartographer:/opt/ros/humble LD_LIBRARY_PATH=/home/yahboom/champ_ws/install/champ_msgs/lib:/home/yahboom/champ_ws/install/champ_base/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/include/std_msgs/std_msgs/msg/:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/ /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ_base
+[1.445s] -- Install configuration: ""
+[1.454s] -- Execute custom install script
+[1.459s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/config/ekf/base_to_footprint.yaml
+[1.459s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/config/ekf/footprint_to_odom.yaml
+[1.459s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/config/velocity_smoother/velocity_smoother.yaml
+[1.459s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/lib/libquadruped_controller.so
+[1.459s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/bin/quadruped_controller_node
+[1.459s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/lib/libmessage_relay.so
+[1.459s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/bin/message_relay_node
+[1.463s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/lib/libstate_estimation.so
+[1.463s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/bin/state_estimation_node
+[1.467s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/lib/champ_base/quadruped_controller_node
+[1.468s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/lib/champ_base/message_relay_node
+[1.474s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/lib/champ_base/state_estimation_node
+[1.474s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/ament_index/resource_index/package_run_dependencies/champ_base
+[1.479s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/ament_index/resource_index/parent_prefix_path/champ_base
+[1.479s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/environment/ament_prefix_path.sh
+[1.486s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/environment/ament_prefix_path.dsv
+[1.486s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/environment/path.sh
+[1.486s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/environment/path.dsv
+[1.486s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/local_setup.bash
+[1.487s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/local_setup.sh
+[1.487s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/local_setup.zsh
+[1.487s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/local_setup.dsv
+[1.487s] -- Symlinking: /home/yahboom/champ_ws/install/champ_base/share/champ_base/package.dsv
+[1.541s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/ament_index/resource_index/packages/champ_base
+[1.542s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.547s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.547s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/cmake/champ_baseConfig.cmake
+[1.547s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/cmake/champ_baseConfig-version.cmake
+[1.549s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_base/share/champ_base/package.xml
+[1.563s] Invoked command in '/home/yahboom/champ_ws/build/champ_base' returned '0': CMAKE_PREFIX_PATH=/home/yahboom/champ_ws/install/champ_msgs:/home/yahboom/champ_ws/install/champ:/home/yahboom/champ_ws/install/champ_teleop:/home/yahboom/champ_ws/install/champ_navigation:/home/yahboom/champ_ws/install/champ_gazebo:/home/yahboom/champ_ws/install/champ_bringup:/home/yahboom/champ_ws/install/champ_base:/home/yahboom/champ_ws/install/champ_description:/home/yahboom/champ_ws/install/champ_config:/home/yahboom/champ_ws/install/champ_cartographer:/opt/ros/humble LD_LIBRARY_PATH=/home/yahboom/champ_ws/install/champ_msgs/lib:/home/yahboom/champ_ws/install/champ_base/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/opt/ros/humble/include/std_msgs/std_msgs/msg/:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/ /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ_base

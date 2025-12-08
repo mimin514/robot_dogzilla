@@ -1,0 +1,1 @@
+/home/yahboom/champ_ws/build/champ_msgs/rosidl_generator_py/champ_msgs/msg/_contacts_stamped_s.c

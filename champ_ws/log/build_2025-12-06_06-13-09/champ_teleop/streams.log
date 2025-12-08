@@ -1,0 +1,23 @@
+[0.014s] Invoking command in '/home/yahboom/champ_ws/build/champ_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ_teleop -- -j4 -l4
+[0.072s] Invoked command in '/home/yahboom/champ_ws/build/champ_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ_teleop -- -j4 -l4
+[0.109s] Invoking command in '/home/yahboom/champ_ws/build/champ_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ_teleop
+[0.123s] -- Install configuration: ""
+[0.123s] -- Execute custom install script
+[0.123s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/launch/teleop.launch.py
+[0.124s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/lib/champ_teleop/champ_teleop.py
+[0.124s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/ament_index/resource_index/package_run_dependencies/champ_teleop
+[0.124s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/ament_index/resource_index/parent_prefix_path/champ_teleop
+[0.124s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/environment/ament_prefix_path.sh
+[0.124s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/environment/ament_prefix_path.dsv
+[0.124s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/environment/path.sh
+[0.124s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/environment/path.dsv
+[0.125s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/local_setup.bash
+[0.127s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/local_setup.sh
+[0.127s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/local_setup.zsh
+[0.127s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/local_setup.dsv
+[0.127s] -- Symlinking: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/package.dsv
+[0.135s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/ament_index/resource_index/packages/champ_teleop
+[0.136s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/cmake/champ_teleopConfig.cmake
+[0.136s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/cmake/champ_teleopConfig-version.cmake
+[0.136s] -- Up-to-date symlink: /home/yahboom/champ_ws/install/champ_teleop/share/champ_teleop/package.xml
+[0.152s] Invoked command in '/home/yahboom/champ_ws/build/champ_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ_teleop

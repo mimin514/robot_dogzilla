@@ -1,4 +1,0 @@
-Invoking command in '/home/yahboom/champ_ws/build/champ_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ_teleop -- -j4 -l4
-Invoked command in '/home/yahboom/champ_ws/build/champ_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/yahboom/champ_ws/build/champ_teleop -- -j4 -l4
-Invoking command in '/home/yahboom/champ_ws/build/champ_teleop': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ_teleop
-Invoked command in '/home/yahboom/champ_ws/build/champ_teleop' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/yahboom/champ_ws/build/champ_teleop
